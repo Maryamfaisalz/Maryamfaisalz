@@ -10,11 +10,11 @@ Targeting data-driven solutions across **E-commerce, Hospitality, Healthcare, an
 
 ### Domain-Specific Case Studies
 
-#### Hospitality & Revenue Optimization
-* **[AtliQ Hotel Revenue Insights](https://github.com/Maryamfaisalz/Atliq_Hotel-Revenue-Insights-Power-BI-Project)**
-  - **The Business Challenge:** Assessed lagging hotel revenues and declining occupancy rates across multiple properties.
-  - **The Solution:** Built an executive Power BI dashboard tracking critical hospitality metrics (RevPAR, ADR, Realization Rate) to support dynamic pricing strategies.
-  - **The Impact:** Provided leadership with clear visibility into underperforming property segments and booking channel efficiency.
+### Healthcare & Pharmaceutical Sales Analytics
+* **[Pharmaceutical Sales Analysis – Power BI](https://github.com/Maryamfaisalz/healthcare-projects/tree/main/pharmaceutical-sales-analysis)**
+  - **The Business Challenge:** Analysed historical pharmaceutical sales data to identify high-performing drug categories, demand fluctuations, and seasonal sales patterns to address inventory planning challenges.
+  - **The Solution:** Performed data cleaning and exploratory data analysis using Python (Pandas, NumPy, Matplotlib) and developed an interactive Power BI dashboard tracking pharmaceutical sales trends, category performance, and demand patterns.
+  - **The Impact:** Identified N02BE as the leading drug category, contributing approximately 49.38% of total recorded sales volume, and highlighted seasonal demand patterns in respiratory medicines (R03) to support more informed inventory planning and demand forecasting.
 
 #### Retail & Consumer Analytics
 * **[Walmart Sales Analysis](https://github.com/Maryamfaisalz/Walmart-Sales-Analysis-SQL-Project)**
