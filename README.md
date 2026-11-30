@@ -11,7 +11,7 @@ Targeting data-driven solutions across **E-commerce, Hospitality, Healthcare, an
 ### Domain-Specific Case Studies
 
 #### Healthcare & Pharmaceutical Sales Analytics
-* **[Pharmaceutical Sales Analysis – Power BI](https://github.com/Maryamfaisalz/healthcare-projects/tree/main/pharmaceutical-sales-analysis)**
+* **[Pharmaceutical Sales Analysis – Python & Power BI](https://github.com/Maryamfaisalz/healthcare-projects/tree/main/pharmaceutical-sales-analysis)**
   - **The Business Challenge:** Analysed historical pharmaceutical sales data to identify high-performing drug categories, demand fluctuations, and seasonal sales patterns to address inventory planning challenges.
   - **The Solution:** Performed data cleaning and exploratory data analysis using Python (Pandas, NumPy, Matplotlib) and developed an interactive Power BI dashboard tracking pharmaceutical sales trends, category performance, and demand patterns.
   - **The Impact:** Identified N02BE as the leading drug category, contributing approximately 49.38% of total recorded sales volume, and highlighted seasonal demand patterns in respiratory medicines (R03) to support more informed inventory planning and demand forecasting.
